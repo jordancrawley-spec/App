@@ -1,0 +1,25 @@
+{
+  "name": "avl-court-mapper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Birds-eye, to-scale AVL gear mapper on a high school basketball court with import/export and signal health.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "framer-motion": "^10.18.0",
+    "lucide-react": "^0.441.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.2.0",
+    "typescript": "^5.5.3",
+    "vite": "^5.2.0"
+  }
+}
